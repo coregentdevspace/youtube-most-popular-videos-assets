@@ -1,0 +1,19 @@
+{
+  "categoryIds": [
+    "all"
+  ],
+  "debug": false,
+  "dedupeAcrossCombos": true,
+  "includeLiveStreamingDetails": false,
+  "includeStatus": false,
+  "includeTopicDetails": false,
+  "regions": [
+    "US",
+    "AU"
+  ],
+  "maxResultsPerPage": 50,
+  "maxPages": 1,
+  "requestTimeoutSecs": 30,
+  "maxRetries": 3,
+  "minDelayMs": 0
+}
